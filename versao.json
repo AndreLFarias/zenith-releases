@@ -1,8 +1,8 @@
 {
-    "versionCode":  21,
-    "versionName":  "1.10.0",
-    "notes":  "Nova aba Comunidade na tela Ao Vivo, com canais regionais, religiosos, educativos e de noticias de uma lista publica da comunidade. Cada link e conferido antes de aparecer, e canais de TV paga e emissoras nacionais ficam de fora. Esses canais tambem entram nas categorias.",
+    "versionCode":  22,
+    "versionName":  "1.10.1",
+    "notes":  "Corrige canais ao vivo que davam erro de decodificador em alguns aparelhos (agora tenta uma qualidade menor sozinho) e permite avancar e voltar o video tocando na barra de tempo ou arrastando para os lados.",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.10.0/zenith-1.10.0.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.10.1/zenith-1.10.1.apk"
             }
 }
