@@ -1,8 +1,8 @@
 {
-    "versionCode":  22,
-    "versionName":  "1.10.1",
-    "notes":  "Corrige canais ao vivo que davam erro de decodificador em alguns aparelhos (agora tenta uma qualidade menor sozinho) e permite avancar e voltar o video tocando na barra de tempo ou arrastando para os lados.",
+    "versionCode":  24,
+    "versionName":  "1.11.0",
+    "notes":  "Controle remoto agora funciona nas paginas de player (ponteiro), nova tentativa automatica quando o video falha na TV e titulos mais limpos",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.10.1/zenith-1.10.1.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.11.0/zenith-1.11.0.apk"
             }
 }
