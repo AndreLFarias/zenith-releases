@@ -1,8 +1,8 @@
 {
-    "versionCode":  24,
-    "versionName":  "1.11.0",
-    "notes":  "Controle remoto agora funciona nas paginas de player (ponteiro), nova tentativa automatica quando o video falha na TV e titulos mais limpos",
+    "versionCode":  25,
+    "versionName":  "1.11.1",
+    "notes":  "Video que falhava em algumas TVs agora usa outro decodificador automaticamente",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.11.0/zenith-1.11.0.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.11.1/zenith-1.11.1.apk"
             }
 }
