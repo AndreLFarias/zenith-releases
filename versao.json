@@ -1,8 +1,8 @@
 {
-    "versionCode":  25,
-    "versionName":  "1.11.1",
-    "notes":  "Video que falhava em algumas TVs agora usa outro decodificador automaticamente",
+    "versionCode":  26,
+    "versionName":  "1.12.0",
+    "notes":  "Player no celular: video em cima com titulo, Voltar, Episodios e Proximo episodio embaixo; controles de toque (play, 10s, barra, proximo, tela cheia); lista de episodios com temporadas, busca, visto e Continuar/Proximo",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.11.1/zenith-1.11.1.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.0/zenith-1.12.0.apk"
             }
 }
