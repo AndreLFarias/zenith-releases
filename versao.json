@@ -1,8 +1,8 @@
 {
-    "versionCode":  26,
-    "versionName":  "1.12.0",
-    "notes":  "Player no celular: video em cima com titulo, Voltar, Episodios e Proximo episodio embaixo; controles de toque (play, 10s, barra, proximo, tela cheia); lista de episodios com temporadas, busca, visto e Continuar/Proximo",
+    "versionCode":  27,
+    "versionName":  "1.12.1",
+    "notes":  "Corrige episodio novo abrindo no tempo do anterior; reduz travamentos do video em series com muitos episodios",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.0/zenith-1.12.0.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.1/zenith-1.12.1.apk"
             }
 }
