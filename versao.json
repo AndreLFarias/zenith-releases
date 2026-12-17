@@ -1,8 +1,8 @@
 {
-    "versionCode":  27,
-    "versionName":  "1.12.1",
-    "notes":  "Corrige episodio novo abrindo no tempo do anterior; reduz travamentos do video em series com muitos episodios",
+    "versionCode":  28,
+    "versionName":  "1.12.2",
+    "notes":  "Cromo volta a tocar direto (filmes e series); series da Cereja agora mostram temporadas e episodios",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.1/zenith-1.12.1.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.2/zenith-1.12.2.apk"
             }
 }
