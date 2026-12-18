@@ -1,8 +1,8 @@
 {
-    "versionCode":  28,
-    "versionName":  "1.12.2",
-    "notes":  "Cromo volta a tocar direto (filmes e series); series da Cereja agora mostram temporadas e episodios",
+    "versionCode":  29,
+    "versionName":  "1.12.3",
+    "notes":  "Cereja: player do site abre dentro da pagina da obra (corrige tela preta apos escolher o servidor)",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.2/zenith-1.12.2.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.3/zenith-1.12.3.apk"
             }
 }
