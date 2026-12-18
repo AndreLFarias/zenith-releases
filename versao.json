@@ -1,8 +1,8 @@
 {
-    "versionCode":  30,
-    "versionName":  "1.12.4",
-    "notes":  "Cereja: volta ao comportamento anterior da pagina do site; legendado toca no player do app; episodios ainda nao lancados saem da lista",
+    "versionCode":  31,
+    "versionName":  "1.13.0",
+    "notes":  "Nova fonte Pessego (filmes e series, link direto em portugues).",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.12.4/zenith-1.12.4.apk"
+                "geral":  "https://github.com/AndreLFarias/zenith-releases/releases/download/v1.13.0/zenith-1.13.0.apk"
             }
 }
